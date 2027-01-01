@@ -1,4 +1,4 @@
-# Project Hawkeye 0.11.0 RC1 for VISE on LMB
+# Project Hawkeye 0.11.0 RC1 for VISE 
 
 Here’s the VISE edition of Hawkeye, a little quality-of-life update for the GTA VI community. It gives you a better look at the road ahead in offline Story Mode. Its design excludes cheats, gameplay exploits, security bypasses, and malicious behavior.
 
