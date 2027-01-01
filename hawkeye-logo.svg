@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 210" role="img" aria-labelledby="title desc">
+  <title id="title">Project Hawkeye logo</title>
+  <desc id="desc">A precise eye inside a minimap reticle, followed by the Project Hawkeye wordmark.</desc>
+  <g transform="translate(15 15)">
+    <circle cx="90" cy="90" r="70" fill="none" stroke="#18C8D0" stroke-width="5"/>
+    <path d="M90 7v15M90 158v15M7 90h15M158 90h15" fill="none" stroke="#18C8D0" stroke-linecap="round" stroke-width="5"/>
+    <path d="M36 90Q90 42 144 90Q90 138 36 90Z" fill="#E9F9FA" stroke="#10283A" stroke-linejoin="round" stroke-width="7"/>
+    <circle cx="90" cy="90" r="23" fill="#18C8D0"/>
+    <circle cx="90" cy="90" r="8" fill="#10283A"/>
+    <circle cx="144" cy="57" r="4" fill="#18C8D0"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="205" y="91" fill="#087E89" font-size="21" font-weight="700" letter-spacing="4">PROJECT</text>
+    <text x="203" y="143" fill="#10283A" font-size="47" font-weight="700" letter-spacing="1">HAWKEYE</text>
+  </g>
+</svg>
