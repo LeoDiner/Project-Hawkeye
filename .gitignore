@@ -1,0 +1,13 @@
+# Local build output and compiler artifacts
+**/out/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
+
+# Local-only packaging and review material
+packages/
+LMB-package/
+release-review/testing/
+release-review/deferred/
