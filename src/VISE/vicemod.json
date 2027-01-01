@@ -1,0 +1,10 @@
+{
+    "id":  "project-hawkeye",
+    "name":  "Project Hawkeye - VISE Edition",
+    "game_build":  "1.0.2.1",
+    "needs":  {
+                  "vicehook":  "0.12.0"
+              },
+    "author":  "Project Hawkeye contributors",
+    "version":  "0.11.0-rc1"
+}
