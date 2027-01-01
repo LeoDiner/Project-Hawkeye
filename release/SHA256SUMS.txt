@@ -1,0 +1,3 @@
+807fe11c65cb50b8379b1b961f77d23f06714add4ea6451255a47d394a16b8d0  Project-Hawkeye-0.11.0-RC1-LMB.zip
+abdfc697afecb86ad1024d8b025f34104fab379a2e2865d8e33a43a77acbffa8  Project-Hawkeye-0.11.0-RC1-VISE.zip
+f0cf97fb2cf8db9f7b30ac52dc968a3a64ef751fbd15b2bf818c7e04e70c980b  RELEASE-NOTES.md
